@@ -1,0 +1,208 @@
+export const translations = {
+  en: {
+    // Nav
+    'nav.home': 'Home',
+    'nav.products': 'Products',
+    'nav.viewer': '3D Viewer',
+    'nav.contact': 'Contact',
+    'nav.tagline': 'Power Your Motion',
+
+    // Hero
+    'hero.title1': 'POWER YOUR',
+    'hero.title2': 'MOTION',
+    'hero.subtitle': 'Precision motor driver boards engineered for industrial, robotics, and custom applications. From compact micro-drivers to high-power industrial controllers.',
+    'hero.cta1': 'View Products',
+    'hero.cta2': 'Contact Us',
+
+    // Stats
+    'stats.boards': '500+',
+    'stats.boards.label': 'Boards Shipped',
+    'stats.current': '200A',
+    'stats.current.label': 'Max Output Current',
+    'stats.voltage': '96V',
+    'stats.voltage.label': 'Max Voltage',
+    'stats.custom': '100%',
+    'stats.custom.label': 'Custom Ready',
+
+    // Categories
+    'cat.title': 'Product Categories',
+    'cat.subtitle': 'Choose the right driver for your application',
+    'cat.small': 'Small',
+    'cat.small.desc': 'Compact drivers for lightweight robotics and hobby projects. Up to 20A/36V.',
+    'cat.medium': 'Medium',
+    'cat.medium.desc': 'Versatile mid-range controllers with advanced interfaces. Up to 50A/48V.',
+    'cat.large': 'Large',
+    'cat.large.desc': 'High-power industrial grade drivers with thermal management. Up to 200A/96V.',
+    'cat.custom': 'Custom',
+    'cat.custom.desc': 'Bespoke motor drivers engineered to your exact specifications.',
+    'cat.explore': 'Explore',
+
+    // Products
+    'products.title': 'All Products',
+    'products.subtitle': 'High-performance motor driver boards for every application',
+    'products.filter.all': 'All',
+    'products.filter.small': 'Small',
+    'products.filter.medium': 'Medium',
+    'products.filter.large': 'Large',
+    'products.filter.custom': 'Custom',
+    'products.view': 'View Details',
+    'products.specs': 'Key Specs',
+    'products.instock': 'In Stock',
+    'products.custom_order': 'Custom Order',
+    'products.voltage': 'Voltage',
+    'products.current': 'Current',
+    'products.interface': 'Interface',
+    'products.weight': 'Weight',
+    'products.dimensions': 'Dimensions',
+
+    // Product detail
+    'detail.specs': 'Technical Specifications',
+    'detail.protection': 'Protection Features',
+    'detail.download': 'Download Datasheet',
+    'detail.quote': 'Request a Quote',
+    'detail.viewer': 'View 3D Model',
+    'detail.back': '← Back to Products',
+
+    // Viewer
+    'viewer.title': '3D Asset Viewer',
+    'viewer.subtitle': 'Drag and drop your 3D model file to inspect it',
+    'viewer.drop': 'DROP YOUR .GLB / .GLTF FILE HERE',
+    'viewer.drop.sub': 'or click to browse files',
+    'viewer.reset': 'Reset View',
+    'viewer.wireframe': 'Wireframe',
+    'viewer.screenshot': 'Screenshot',
+    'viewer.tip': 'Mouse: orbit · Scroll: zoom · Right-click: pan',
+    'viewer.demo': 'Showing demo model — drop your own .glb file to load it',
+
+    // Contact
+    'contact.title': 'Get In Touch',
+    'contact.subtitle': 'Have a project in mind? Tell us about your requirements.',
+    'contact.name': 'Full Name',
+    'contact.email': 'Email Address',
+    'contact.phone': 'Phone Number',
+    'contact.subject': 'Subject',
+    'contact.subject.general': 'General Inquiry',
+    'contact.subject.quote': 'Request a Quote',
+    'contact.subject.custom': 'Custom Order',
+    'contact.subject.support': 'Technical Support',
+    'contact.message': 'Message',
+    'contact.send': 'Send Message',
+    'contact.sending': 'Sending...',
+    'contact.success': 'Message sent successfully! We\'ll reply within 24 hours.',
+    'contact.error': 'Failed to send. Please try again or email us directly.',
+    'contact.info.title': 'Contact Information',
+    'contact.info.email': 'info@monsterdrive.co.th',
+    'contact.info.line': '@monsterdrive',
+    'contact.info.hours': 'Mon–Fri, 9:00–18:00 ICT',
+
+    // Footer
+    'footer.tagline': 'Precision motor driver technology for the next generation of machines.',
+    'footer.products': 'Products',
+    'footer.company': 'Company',
+    'footer.rights': '© 2024 MonsterDrive. All rights reserved.',
+  },
+  th: {
+    // Nav
+    'nav.home': 'หน้าแรก',
+    'nav.products': 'สินค้า',
+    'nav.viewer': 'ดู 3D',
+    'nav.contact': 'ติดต่อ',
+    'nav.tagline': 'พลังแห่งการขับเคลื่อน',
+
+    // Hero
+    'hero.title1': 'ขับเคลื่อน',
+    'hero.title2': 'ทุกการเคลื่อนไหว',
+    'hero.subtitle': 'บอร์ดขับมอเตอร์ความแม่นยำสูง ออกแบบสำหรับอุตสาหกรรม หุ่นยนต์ และงานคัสตอม ตั้งแต่ขนาดเล็กถึงระดับอุตสาหกรรม',
+    'hero.cta1': 'ดูสินค้า',
+    'hero.cta2': 'ติดต่อเรา',
+
+    // Stats
+    'stats.boards': '500+',
+    'stats.boards.label': 'บอร์ดที่จัดส่งแล้ว',
+    'stats.current': '200A',
+    'stats.current.label': 'กระแสสูงสุด',
+    'stats.voltage': '96V',
+    'stats.voltage.label': 'แรงดันสูงสุด',
+    'stats.custom': '100%',
+    'stats.custom.label': 'รองรับงานคัสตอม',
+
+    // Categories
+    'cat.title': 'หมวดหมู่สินค้า',
+    'cat.subtitle': 'เลือกบอร์ดขับมอเตอร์ที่เหมาะกับงานของคุณ',
+    'cat.small': 'ขนาดเล็ก',
+    'cat.small.desc': 'บอร์ดขนาดกะทัดรัด สำหรับหุ่นยนต์น้ำหนักเบาและงานอดิเรก รองรับสูงสุด 20A/36V',
+    'cat.medium': 'ขนาดกลาง',
+    'cat.medium.desc': 'คอนโทรลเลอร์อเนกประสงค์พร้อมอินเทอร์เฟซขั้นสูง รองรับสูงสุด 50A/48V',
+    'cat.large': 'ขนาดใหญ่',
+    'cat.large.desc': 'บอร์ดระดับอุตสาหกรรมกำลังสูงพร้อมระบบระบายความร้อน รองรับสูงสุด 200A/96V',
+    'cat.custom': 'คัสตอม',
+    'cat.custom.desc': 'บอร์ดขับมอเตอร์ที่ออกแบบตามความต้องการของคุณโดยเฉพาะ',
+    'cat.explore': 'ดูเพิ่มเติม',
+
+    // Products
+    'products.title': 'สินค้าทั้งหมด',
+    'products.subtitle': 'บอร์ดขับมอเตอร์ประสิทธิภาพสูงสำหรับทุกการใช้งาน',
+    'products.filter.all': 'ทั้งหมด',
+    'products.filter.small': 'ขนาดเล็ก',
+    'products.filter.medium': 'ขนาดกลาง',
+    'products.filter.large': 'ขนาดใหญ่',
+    'products.filter.custom': 'คัสตอม',
+    'products.view': 'ดูรายละเอียด',
+    'products.specs': 'สเปคหลัก',
+    'products.instock': 'มีสินค้า',
+    'products.custom_order': 'สั่งผลิต',
+    'products.voltage': 'แรงดัน',
+    'products.current': 'กระแส',
+    'products.interface': 'อินเทอร์เฟซ',
+    'products.weight': 'น้ำหนัก',
+    'products.dimensions': 'ขนาด',
+
+    // Product detail
+    'detail.specs': 'สเปคทางเทคนิค',
+    'detail.protection': 'ระบบป้องกัน',
+    'detail.download': 'ดาวน์โหลด Datasheet',
+    'detail.quote': 'ขอใบเสนอราคา',
+    'detail.viewer': 'ดูโมเดล 3D',
+    'detail.back': '← กลับไปสินค้า',
+
+    // Viewer
+    'viewer.title': 'ดูโมเดล 3D',
+    'viewer.subtitle': 'ลาก-วางไฟล์ 3D ของคุณเพื่อตรวจสอบ',
+    'viewer.drop': 'วางไฟล์ .GLB / .GLTF ที่นี่',
+    'viewer.drop.sub': 'หรือคลิกเพื่อเลือกไฟล์',
+    'viewer.reset': 'รีเซ็ตมุมมอง',
+    'viewer.wireframe': 'โครงลวด',
+    'viewer.screenshot': 'บันทึกภาพ',
+    'viewer.tip': 'เมาส์: หมุน · สกรอล: ซูม · คลิกขวา: เลื่อน',
+    'viewer.demo': 'กำลังแสดงโมเดลตัวอย่าง — วางไฟล์ .glb เพื่อโหลด',
+
+    // Contact
+    'contact.title': 'ติดต่อเรา',
+    'contact.subtitle': 'มีโปรเจกต์ในใจ? บอกเราเกี่ยวกับความต้องการของคุณ',
+    'contact.name': 'ชื่อ-นามสกุล',
+    'contact.email': 'อีเมล',
+    'contact.phone': 'เบอร์โทรศัพท์',
+    'contact.subject': 'หัวข้อ',
+    'contact.subject.general': 'สอบถามทั่วไป',
+    'contact.subject.quote': 'ขอใบเสนอราคา',
+    'contact.subject.custom': 'สั่งผลิตคัสตอม',
+    'contact.subject.support': 'ขอความช่วยเหลือด้านเทคนิค',
+    'contact.message': 'ข้อความ',
+    'contact.send': 'ส่งข้อความ',
+    'contact.sending': 'กำลังส่ง...',
+    'contact.success': 'ส่งข้อความสำเร็จ! เราจะตอบกลับภายใน 24 ชั่วโมง',
+    'contact.error': 'ส่งไม่สำเร็จ กรุณาลองใหม่หรืออีเมลตรงหาเรา',
+    'contact.info.title': 'ข้อมูลติดต่อ',
+    'contact.info.email': 'info@monsterdrive.co.th',
+    'contact.info.line': '@monsterdrive',
+    'contact.info.hours': 'จันทร์–ศุกร์ 9:00–18:00 น.',
+
+    // Footer
+    'footer.tagline': 'เทคโนโลยีบอร์ดขับมอเตอร์ความแม่นยำสูงสำหรับเครื่องจักรยุคใหม่',
+    'footer.products': 'สินค้า',
+    'footer.company': 'บริษัท',
+    'footer.rights': '© 2024 MonsterDrive สงวนลิขสิทธิ์',
+  },
+} as const
+
+export type TranslationKeys = keyof typeof translations.en
